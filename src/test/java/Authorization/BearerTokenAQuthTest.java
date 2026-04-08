@@ -1,0 +1,26 @@
+package Authorization;
+
+import org.testng.annotations.Test;
+
+import  static io.restassured.RestAssured.*;
+
+public class BearerTokenAQuthTest {
+	
+	@Test
+	public void sampletest() {
+		
+	given()
+	 .auth().oauth2("eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJsZUN3YUNPai00RXVlbzJkTFFrTmZuLXh2M0F3Nm5ZdWZtS0pINXBFWkNNIn0.eyJleHAiOjE3NTgyNzU5MDIsImlhdCI6MTc1ODI3NDE4NywianRpIjoiMzZiZjdkNDMtNjE3Ny00Yzg0LTgzMmItMTljOGY1NjZlODE0IiwiaXNzIjoiaHR0cDovLzQ5LjI0OS4yOC4yMTg6ODE4MC9hdXRoL3JlYWxtcy9uaW56YSIsImF1ZCI6ImFjY291bnQiLCJzdWIiOiI0ODVlYTJhYi1kY2MzLTQwOGItOTUxZi04NGMwM2JmZDAwMmYiLCJ0eXAiOiJCZWFyZXIiLCJhenAiOiJuaW56YS1jbGllbnQiLCJzZXNzaW9uX3N0YXRlIjoiNjczNzQ0MzEtZmU5Ni00Y2M3LWI2OWQtMGMxZDdmMmQ4MmMxIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyJodHRwOi8vNDkuMjQ5LjI4LjIxODo4MDkxIl0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJkZWZhdWx0LXJvbGVzLW5pbnphIiwib2ZmbGluZV9hY2Nlc3MiLCJhZG1pbiIsInVtYV9hdXRob3JpemF0aW9uIl19LCJyZXNvdXJjZV9hY2Nlc3MiOnsiYWNjb3VudCI6eyJyb2xlcyI6WyJtYW5hZ2UtYWNjb3VudCIsIm1hbmFnZS1hY2NvdW50LWxpbmtzIiwidmlldy1wcm9maWxlIl19fSwic2NvcGUiOiJlbWFpbCBwcm9maWxlIiwic2lkIjoiNjczNzQ0MzEtZmU5Ni00Y2M3LWI2OWQtMGMxZDdmMmQ4MmMxIiwiZW1haWxfdmVyaWZpZWQiOmZhbHNlLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJybWd5YW50cmEifQ.dmj52ciVNUF1DL88lae7mPsytQZmsKDz9lfNIc6jKvIryg5wMle89Qm9Iz9ZOCBqdk8c-1mGO6bcRHEY0GzPqMjF5RpmYHVqw0BUMxtKWrN8xF_txuQlgP44f5u9U3rcnCbYX2CWmxVDZjtO0xWPkus6Uob8RqODJbhXfbEwrmQ3SLZ41iKCRzBN73OoL7Uffz5gfpI_VRq0jUK0UriWPhKLCqjLuQbZdPnBlUyhqUxlO2rJR06M-M-726oNZtdOfyDwgU96bQ_a9vVk4m6szlIYhMPSZMVfGY3GdQzn8lMacwm5y57ftrriTHNhPi1wvwAsMiZ-g2mZgnHC1AjmzA")
+	   .log().all()
+	     .when()
+	       .get("http://49.249.28.218:8091/")
+	       .then()
+	        .log().all();
+	
+	
+	
+	
+	
+	}
+
+}
